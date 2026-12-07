@@ -13,14 +13,14 @@ export default defineConfig(async () => {
     const aliases: Record<string, string> = {};
     try {
         const packages = fs.readdirSync(
-            path.resolve(import.meta.dirname, '../../packages')
+            path.resolve(__dirname, '../../packages')
         );
         for (const dirName of packages) {
             if (dirName === 'create-react-admin') continue;
             const packageJson = JSON.parse(
                 fs.readFileSync(
                     path.resolve(
-                        import.meta.dirname,
+                        __dirname,
                         '../../packages',
                         dirName,
                         'package.json'
@@ -29,7 +29,7 @@ export default defineConfig(async () => {
                 )
             );
             aliases[packageJson.name] = path.resolve(
-                import.meta.dirname,
+                __dirname,
                 `../../packages/${packageJson.name}/src`
             );
         }

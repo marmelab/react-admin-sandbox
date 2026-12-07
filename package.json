@@ -1,17 +1,13 @@
 {
     "name": "simple",
-    "version": "5.15.7",
+    "version": "5.15.8",
     "private": true,
     "type": "module",
-    "engines": {
-        "node": "^20.19.0 || >=22.12.0"
-    },
     "scripts": {
         "dev": "vite",
         "build": "vite build",
         "serve": "vite preview",
-        "type-check": "tsc --noEmit",
-        "postinstall": "node scripts/check-rolldown-wasm.js"
+        "type-check": "tsc --noEmit"
     },
     "dependencies": {
         "@mui/icons-material": "^5.16.12",
@@ -21,23 +17,23 @@
         "fakerest": "^4.1.3",
         "jsonexport": "^3.2.0",
         "lodash": "~4.18.1",
-        "ra-data-fakerest": "^5.15.7",
-        "ra-i18n-polyglot": "^5.15.7",
-        "ra-input-rich-text": "^5.15.7",
-        "ra-language-english": "^5.15.7",
-        "ra-language-french": "^5.15.7",
+        "ra-data-fakerest": "^5.15.8",
+        "ra-i18n-polyglot": "^5.15.8",
+        "ra-input-rich-text": "^5.15.8",
+        "ra-language-english": "^5.15.8",
+        "ra-language-french": "^5.15.8",
         "react": "^18.3.1",
-        "react-admin": "^5.15.7",
+        "react-admin": "^5.15.8",
         "react-dom": "^18.3.1",
         "react-hook-form": "^7.72.0",
-        "react-router": "^7.18.5",
-        "react-router-dom": "^7.18.5"
+        "react-router": "^6.28.1",
+        "react-router-dom": "^6.28.1"
     },
     "devDependencies": {
-        "@rolldown/binding-wasm32-wasi": "1.2.16",
-        "@types/react": "^18.3.31",
-        "@types/react-dom": "^18.3.7",
+        "@hookform/devtools": "^4.3.3",
         "@vitejs/plugin-react": "^6.0.5",
+        "little-state-machine": "^4.8.1",
+        "react-simple-animate": "^3.5.3",
         "typescript": "^5.1.3",
         "vite": "^8.1.5"
     }
